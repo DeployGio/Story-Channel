@@ -109,7 +109,8 @@ Gli attrezzi del motore si riusano (camera, lotte, aure); l'idea, la forma e il 
 
 ## 11. Audio
 - La voce si capisce SEMPRE: voce x1.25, effetti circa 0.38 abbassati sotto la voce, canzone 0.45 con abbassamento leggero. Mix a -14 LUFS.
-- La canzone la sceglie Gio.
+- **MAI prendere audio da internet** (Gio 27/12): niente voci, versi, suoni o canzoni scaricati da siti. Si usano solo la libreria `suoni/` del motore, i suoni creati da noi e i file che manda Gio.
+- La canzone la sceglie Gio, tra quelle che ha già mandato o una nuova mandata da lui.
 - Un effetto a ogni stacco + passi + colpi + transizioni (circa 300 per video), dalla libreria `suoni/` o creati da noi.
 - Il personaggio e la sua mossa hanno un suono proprio, fatto apposta. Silenzio prima dei colpi forti.
 - Se cambia solo l'audio non si rifà il video.
@@ -162,6 +163,7 @@ Se una voce non è fatta, lo si dice chiaro. Ogni giudizio nuovo di Gio diventa 
 **Effetti e audio**
 - [ ] Transizioni nate dalla storia, tutte diverse, controllate
 - [ ] Energie e aure in 3D + 2D; lotte con colpi veri
+- [ ] Nessun audio preso da internet
 - [ ] Voce sempre chiara; effetti su stacchi, passi, colpi e transizioni; pronunce giuste
 
 **Prima di consegnare**
