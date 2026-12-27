@@ -17,7 +17,7 @@ Si legge PRIMA di ogni video. Ogni video nuovo parte da qui, ha ZERO errori, non
 
 ## 1. Prima di iniziare
 1. Leggere questo file, `regole/story-blox.md`, `regole/registro.md` (personaggi e frasi già usati) e la memoria del progetto.
-2. Scrivere la **scheda del personaggio** (sezione 2) e controllare su `registro.md` che non sia uno già fatto.
+2. Scrivere la **scheda del personaggio** (sezione 2). `registro.md` si legge in silenzio, solo per non fare doppioni quando il personaggio lo scegliamo noi: se Gio chiede esplicitamente un personaggio già fatto, si fa senza fermarsi e senza chiedere conferma.
 3. Codice nel motore 3D (`DeployGio/Motore-3D`, skill `storia-vettoriale`). Ogni video ha la sua cartella: personaggi, mondi, scene, effetti sonori.
 
 ## 2. Scheda del personaggio (si scrive prima del copione)
