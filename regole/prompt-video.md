@@ -1,23 +1,23 @@
 # Prompt: come si fa un video Story Channel (qualità minima)
 
-Versione generale del 27/12/2026 (Gio: tenere questa qualità per qualunque personaggio, senza regole legate agli anime).
+Versione generale del 27/12/2026 (Gio: tenere questa qualità per qualunque personaggio, inventato o già esistente).
 Si legge PRIMA di ogni video. Ogni video nuovo parte da qui, ha ZERO errori, non è fatto peggio di quello prima e aggiunge qualcosa di nuovo.
 **Ogni volta che un video migliora o Gio dà un giudizio, questo testo si aggiorna subito.**
 
 ## 0. Il compito, detto come un prompt
 
 > Fai un video verticale 9:16 di 1:20-1:30 che racconta la storia di UN personaggio nel SUO mondo.
-> Personaggio, mondo, poteri, oggetti e storia sono ORIGINALI, inventati per questo canale: nome, aspetto e colori suoi.
+> Il personaggio può essere inventato da noi oppure già esistente (lo decide Gio): in tutti e due i casi ha nome, aspetto e colori precisi, scritti nella scheda.
 > Personaggi 2D disegnati a pezzi dentro un mondo 3D pieno di dettagli: il bello è il misto 2D + 3D, lucido e colorato, con luci da cinema.
 > Si apre con la sua MOSSA SPECIALE fatta al massimo e si chiude con una domanda da commentare.
 > Ogni frase della voce si VEDE: il personaggio fa quello che la voce dice, filmato da 2-4 punti diversi.
 > Prima la foto dei personaggi, poi una prova di 10 secondi, poi il video intero come PROVA. Si pubblica solo col sì di Gio.
 
-**Cosa vuol dire originale.** Niente personaggi, storie, luoghi, oggetti, mosse o suoni di anime, film, fumetti o giochi esistenti, nemmeno col nome cambiato e pochi ritocchi. Da quei generi si prendono solo i temi (vendetta, sacrificio, il buono che diventa cattivo) e il modo di raccontare.
+**Personaggi e storie già esistenti.** Si può lavorare anche su personaggi e storie che esistono già. In quel caso la scheda (sezione 2) si compila dall'opera: aspetto, colori, poteri, luoghi e fatti della storia restano fedeli, in ordine e senza inventare.
 
 ## 1. Prima di iniziare
 1. Leggere questo file, `regole/story-blox.md`, `regole/registro.md` (personaggi e frasi già usati) e la memoria del progetto.
-2. Scrivere la **scheda del personaggio** (sezione 2) e controllare che non assomigli a uno famoso né a uno già fatto.
+2. Scrivere la **scheda del personaggio** (sezione 2) e controllare su `registro.md` che non sia uno già fatto.
 3. Codice nel motore 3D (`DeployGio/Motore-3D`, skill `storia-vettoriale`). Ogni video ha la sua cartella: personaggi, mondi, scene, effetti sonori.
 
 ## 2. Scheda del personaggio (si scrive prima del copione)
@@ -109,9 +109,9 @@ Gli attrezzi del motore si riusano (camera, lotte, aure); l'idea, la forma e il 
 
 ## 11. Audio
 - La voce si capisce SEMPRE: voce x1.25, effetti circa 0.38 abbassati sotto la voce, canzone 0.45 con abbassamento leggero. Mix a -14 LUFS.
-- **Niente audio di anime, film, serie o giochi** (Gio 27/12): né voci, né versi, né effetti, né sigle. Vanno bene la libreria `suoni/` del motore, i suoni creati da noi, i file che manda Gio e gli effetti generici con licenza libera (CC0), anche da internet, controllando la licenza.
+- Suoni: libreria `suoni/` del motore, suoni creati da noi, file che manda Gio ed effetti presi da internet.
 - La canzone la sceglie Gio.
-- Un effetto a ogni stacco + passi + colpi + transizioni (circa 300 per video), dalla libreria `suoni/` o creati da noi.
+- Un effetto a ogni stacco + passi + colpi + transizioni (circa 300 per video).
 - Il personaggio e la sua mossa hanno un suono proprio, fatto apposta. Silenzio prima dei colpi forti.
 - Se cambia solo l'audio non si rifà il video.
 
@@ -146,7 +146,7 @@ Gli attrezzi del motore si riusano (camera, lotte, aure); l'idea, la forma e il 
 Se una voce non è fatta, lo si dice chiaro. Ogni giudizio nuovo di Gio diventa una voce.
 
 **Storia e personaggi**
-- [ ] Personaggio, mondo, poteri e storia originali; non assomiglia a nessuno di famoso
+- [ ] Scheda del personaggio rispettata in tutto; se il personaggio esiste già, fedele all'opera
 - [ ] 1:20-1:30, frasi corte, apertura nuova, tutti i momenti chiave, domanda finale
 - [ ] Mossa speciale in apertura; presentato solo il protagonista, col suo oggetto
 - [ ] Foto in fila mandata; personaggi uguali alla scheda in ogni scena
@@ -163,7 +163,6 @@ Se una voce non è fatta, lo si dice chiaro. Ogni giudizio nuovo di Gio diventa 
 **Effetti e audio**
 - [ ] Transizioni nate dalla storia, tutte diverse, controllate
 - [ ] Energie e aure in 3D + 2D; lotte con colpi veri
-- [ ] Nessun audio di anime, film, serie o giochi
 - [ ] Voce sempre chiara; effetti su stacchi, passi, colpi e transizioni; pronunce giuste
 
 **Prima di consegnare**
