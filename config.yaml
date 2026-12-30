@@ -15,3 +15,5 @@ video:
 
 # TikTok via Buffer: nome del canale TikTok come appare su Buffer. Vuoto = TikTok spento (da collegare).
 tiktok_buffer_canale: "Story blocks channel"   # nome del canale TikTok su Buffer (Gio 21/12)
+# Etichetta "generato con IA" su TikTok (Gio 30/12): obbligatoria se voce o immagini fatte con l'IA sembrano vere (le nostre voci si').
+tiktok_etichetta_ia: true
