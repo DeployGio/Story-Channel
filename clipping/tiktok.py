@@ -129,11 +129,19 @@ def con_copertina(video: Path, copertina: Path) -> tuple[Path, int]:
     return out, int((dur + 0.3) * 1000)
 
 
+def etichetta_ia() -> str:
+    """Etichetta "generato con IA" di TikTok (Gio 30/12): serve quando voce o immagini fatte con l'IA sembrano vere.
+    Le nostre voci lo sembrano, quindi e' accesa; config.yaml `tiktok_etichetta_ia: false` la spegne."""
+    return "metadata: {tiktok: {isAiGenerated: %s}}, " % ("true" if load_config().get("tiktok_etichetta_ia", True) else "false")
+
+
 def pubblica(canale: str, asset: str, testo: str, quando: str | None = None, offset: int = 1500, notifica: bool = False) -> str:
     modo = f"mode: customScheduled, dueAt: {json.dumps(quando)}" if quando else "mode: shareNow"
     # notifica = Buffer NON pubblica: manda una notifica sul telefono e Gio finisce il post nell'app TikTok (es. per aggiungere la canzone)
     tipo = "notification" if notifica else "automatic"
-    m = ("mutation { createPost(input: {text: %s, channelId: %s, schedulingType: " + tipo + ", %s, "
+    # con la notifica Buffer non puo' mettere l'etichetta: la accende Gio nell'app TikTok
+    etichetta = "" if notifica else etichetta_ia()
+    m = ("mutation { createPost(input: {text: %s, channelId: %s, schedulingType: " + tipo + ", %s, " + etichetta +
          "assets: [{video: {id: %s, metadata: {thumbnailOffset: %d}}}]}) { ... on PostActionSuccess { post { id } } "
          "... on MutationError { message } } }") % (json.dumps(testo), json.dumps(canale), modo, json.dumps(asset), offset)
     d = _gql(m)["createPost"]
@@ -179,7 +187,7 @@ def manda(video: Path, titolo: str, tag: str = "", when=None, copertina: Path | 
     org = organizzazione()
     post = pubblica(trova_canale(org, voluto), carica_video(org, video), didascalia(titolo.strip(), tags),
                     when.isoformat() if when else None, offset, notifica)
-    print(f"TikTok: '{titolo}' mandato a Buffer (post {post}), " + ("NOTIFICA da finire nell'app" if notifica else (f"esce {when.isoformat()}" if when else "esce subito")))
+    print(f"TikTok: '{titolo}' mandato a Buffer (post {post}), " + ("NOTIFICA da finire nell'app (accendere li' anche l'etichetta IA)" if notifica else (f"esce {when.isoformat()}" if when else "esce subito")))
 
 if __name__ == "__main__":
     main()
